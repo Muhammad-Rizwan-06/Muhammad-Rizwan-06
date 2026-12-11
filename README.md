@@ -6,6 +6,7 @@
 
 I build production-grade web platforms, from React interfaces to scalable backends, cloud infrastructure and AI assistants, for startups and growing businesses.
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=netlify&logoColor=00C7B7)](https://mrizwan-portfolio.netlify.app)
 [![Resume](https://img.shields.io/badge/Resume-F5B700?style=for-the-badge&logo=googledrive&logoColor=black)](https://drive.google.com/file/d/1sF91qgyA25mbwmHPV6RbrYTl_8VIHp4U/view?usp=sharing)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/engrmrrizwan)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:engr.muhammadrizwan06@gmail.com)
@@ -30,7 +31,7 @@ I build production-grade web platforms, from React interfaces to scalable backen
 | Product | What it does | Stack |
 |---|---|---|
 | 🩺 **[HiDoctor](https://hidoctor.pk)** | Healthcare marketplace for clinic visits and video consultations with verified doctors, plus hospitals, labs and pharmacies. Its **AI assistant** finds doctors, checks availability, and books, cancels or reschedules appointments through conversation. | React, Node.js, Express, LLM tool calling |
-| 🏗️ **[Builtrly CRM](https://app.builtrly.com)** | CRM for roofing businesses covering contracts, inspections, work orders, invoicing and user management. | React, TypeScript, AWS Lambda, API Gateway, DynamoDB, S3, CloudFront |
+| 🏗️ **[Builtrly CRM](https://app.builtrly.com)** | CRM for roofing businesses covering contracts, inspections, work orders, invoicing and user management. | React, TypeScript, AWS Cloud, DynamoDB |
 | 📊 **[Business Management System](https://bms.solutionnex.com)** | Multi-tenant platform giving each company an isolated workspace for inventory, invoicing, quotations, ledger, expenses and investments. **Processes sales worth crores of rupees.** | React, Node.js, Express, MongoDB |
 | 🧠 **[HLPS Clinic Booking](https://app.hlps.pk)** | Appointment platform for a mental health clinic with specialist search, live availability, in-clinic and video sessions, role-based dashboards and an **AI assistant**. | React, Node.js, Express |
 | 💌 **[Haan](https://haan.pk)** | Animated digital wedding invitations with a design catalogue, one-time checkout and client portal. Rated 4.9/5 across 1,500+ celebrations. | React, Node.js, Express |
@@ -58,12 +59,14 @@ I build production-grade web platforms, from React interfaces to scalable backen
 
 **Cloud & DevOps**
 
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
-![AWS Lambda](https://img.shields.io/badge/AWS_Lambda-FF9900?style=for-the-badge&logo=awslambda&logoColor=white)
-![Amazon S3](https://img.shields.io/badge/S3-569A31?style=for-the-badge&logo=amazons3&logoColor=white)
+![AWS Cloud](https://img.shields.io/badge/AWS_Cloud-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
+![Cloud Architecture](https://img.shields.io/badge/Cloud_Architecture-0F172A?style=for-the-badge&logo=icloud&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
+![CI/CD](https://img.shields.io/badge/CI%2FCD_Pipelines-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![Infrastructure](https://img.shields.io/badge/Deployment_%26_Scaling-FF9900?style=for-the-badge&logo=serverfault&logoColor=white)
+![Monitoring](https://img.shields.io/badge/Monitoring_%26_Logging-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
+
+> Designing, deploying and scaling cloud infrastructure on AWS: compute, storage, networking, CDN, domains and SSL, automated CI/CD and production monitoring.
 
 **Databases**
 
@@ -75,6 +78,7 @@ I build production-grade web platforms, from React interfaces to scalable backen
 **AI & LLMs**
 
 ![Gemini](https://img.shields.io/badge/Gemini_API-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude_API-D97757?style=for-the-badge&logo=claude&logoColor=white)
 ![OpenAI](https://img.shields.io/badge/OpenAI_API-412991?style=for-the-badge&logo=openai&logoColor=white)
 ![MCP](https://img.shields.io/badge/MCP-000000?style=for-the-badge&logo=anthropic&logoColor=white)
 
@@ -94,7 +98,7 @@ I build production-grade web platforms, from React interfaces to scalable backen
 
 - Shipped multiple live client products, including **HiDoctor**, **Builtrly CRM**, the **HLPS** clinic booking platform and **Haan** digital invitations.
 - **HiDoctor:** built a healthcare marketplace with an AI assistant that finds doctors, checks availability, and books, cancels or reschedules appointments through conversation.
-- **Builtrly:** architected the backend on AWS Lambda, API Gateway and DynamoDB (single-table design), deployed the frontend on S3 and CloudFront with a custom domain and SSL, and wrote the full API documentation.
+- **Builtrly:** architected the cloud backend on AWS with DynamoDB (single-table design), handled deployment, CDN, custom domain and SSL, and wrote the full API documentation.
 - **HLPS:** built specialist search with live availability, in-clinic and video booking, admin, patient and specialist dashboards, and an AI assistant.
 - **Haan:** built an animated invitation product with a design catalogue, one-time checkout and client portal, used for 1,500+ celebrations.
 
